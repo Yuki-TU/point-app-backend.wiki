@@ -1,0 +1,1 @@
+https://hack-31.github.io/point-app-backend/swagger/
